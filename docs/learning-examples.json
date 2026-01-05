@@ -1,0 +1,20 @@
+{
+  "name": "multi-agent-learning",
+  "version": "1.0.0",
+  "description": "多Agent系统学习示例",
+  "type": "module",
+  "scripts": {
+    "step1": "node step1-simple.js",
+    "step2": "node step2-routing.js",
+    "step3": "node step3-parallel.js",
+    "step4": "node step4-accumulator.js",
+    "all": "echo '依次运行所有示例...' && npm run step1 && echo '' && npm run step2 && echo '' && npm run step3 && echo '' && npm run step4"
+  },
+  "dependencies": {
+    "@langchain/langgraph": "^0.2.0",
+    "@langchain/core": "^0.3.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

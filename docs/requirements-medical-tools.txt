@@ -1,0 +1,38 @@
+# 智能诊疗助手 - 外部工具依赖
+# 安装命令: pip install -r requirements-medical-tools.txt
+
+# ====================
+# 核心框架
+# ====================
+langgraph>=0.2.0
+langchain>=0.3.0
+langchain-openai>=0.2.0
+langchain-community>=0.3.0
+
+# ====================
+# 外部工具 SDK
+# ====================
+# Tavily Search API (最新医疗信息搜索)
+tavily-python>=0.5.0
+
+# Wikipedia (无需额外依赖，通过 langchain-community 集成)
+
+# ====================
+# 可选工具
+# ====================
+# Bing Search (Microsoft 搜索引擎)
+# azure-search-documents>=11.4.0
+
+# OpenWeatherMap (天气数据)
+# pyowm>=3.3.0
+
+# PubMed (医学文献数据库)
+# biopython>=1.83
+
+# ====================
+# 其他依赖
+# ====================
+python-dotenv>=1.0.0  # 环境变量管理
+requests>=2.31.0      # HTTP 请求
+aiohttp>=3.9.0        # 异步 HTTP
+ipython>=8.0.0        # 图形可视化支持
